@@ -8,6 +8,7 @@ public class TestaCarros {
 		carroEletricoValido();
 		aceleracaoInvalida();
 		bateriaInsuficiente();
+		nivelBateriaNegativo();
 		
 	}
 	
@@ -56,7 +57,7 @@ public class TestaCarros {
 	static void nivelBateriaNegativo() {
 		System.out.println("\nCaso 4: bateria negativa: ");
 		try {
-			CarroEletrico ce = new CarroEletrico("Tesla Model 1", 0, 10);
+			CarroEletrico ce = new CarroEletrico("Tesla Model 1", 0, -10);
 			
 			ce.acelerar(50);
 			
